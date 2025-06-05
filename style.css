@@ -1,0 +1,384 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr); 
+        grid-template-rows: repeat(7, auto); 
+        grid-template-areas:
+        "first first second second"
+        "first first second second"
+        "third fourth fifth sixth"
+        "third fourth fifth sixth"
+        "seventh eighth eighth sixth"
+        "seventh eighth eighth sixth"
+        "ninth tenth eleventh eleventh";
+    }
+    
+
+    .first-class {
+        grid-area: first;
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 40px;
+    }
+    
+    .first-class .text-section {
+        width: 55%;
+        text-align: left;
+        display: inline-block;
+    }
+    .first-class .text-section p {
+            margin: 20px auto;
+            font-family: 'Open Sans', sans-serif; 
+            font-size: 9px;
+            color: #888;
+            letter-spacing: 1px; 
+            font-weight: bold;
+        }
+    .first-class .text-section h2{ font-family: Arvo, sans-serif;
+    }
+    
+    .first-class .image-section {
+        width: 47%;
+        max-width: 100%;
+        display: inline-block;
+        align-self: flex-end;
+        margin-left: 20px;
+    }
+    .first-class .image-section img{width:200px;}
+
+.second-class {
+    grid-area: second;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #f7f8f9;
+    text-align: center;
+    padding: 60px; 
+}
+.second-class h1 {
+    font-family: Arvo, sans-serif;
+    font-size: 38px;
+    line-height: 44px;
+    margin-top: 20px;
+    color: #333; 
+    padding: 10px 0;
+}
+
+.second-class p {
+    font-family: 'Open Sans', sans-serif; 
+    font-size: 9px;
+    color: #888;
+    letter-spacing: 1px; 
+    font-weight: bold;
+}
+
+.second-class a {
+    color: #27b9c2;
+    font-family: arial, sans-serif;
+
+
+}
+
+.third-class {
+    grid-area: third;
+    display: grid;
+    place-items: center; 
+    background-color: #f05638;
+    padding: 30px; 
+}
+
+.third-class a {
+    color: #ffc80a;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    letter-spacing: 1px; 
+    font-size: 12px;
+    font-weight: bold;
+    font-family: arial, sans-serif;
+}
+.third-class img {
+    width: 80%; 
+}
+.third-class h3 {
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family: Arvo, sans-serif;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+}
+
+.fourth-class {
+    grid-area: fourth;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 40px;
+}
+.fourth-class img {
+    position: relative;
+    margin-top: 20px;
+    vertical-align: middle;
+    display: inline-block;
+    width: 100%;
+    justify-content: center;
+}
+.fourth-class p{
+    font-family: 'Open Sans', sans-serif; 
+    font-size: 9px;
+    color: #888;
+    letter-spacing: 1px; 
+    font-weight: bold;
+}
+.fourth-class h2{
+    font-family: Arvo, sans-serif;
+    font-size: 28px;
+    line-height: 44px;
+    margin-top: 20px;
+    color: #333; 
+}
+.fifth-class {
+        grid-area: fifth;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 40px; 
+        text-align: left;
+}
+.fifth-class a {
+color: #27b9c2;
+text-decoration: none;
+font-family: arial, sans-serif;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 1px; 
+}
+.fifth-class p{
+    font-size: 12px;
+    color: #888;
+    font-family: 'Open Sans', sans-serif; 
+    padding-bottom: 0;
+
+}
+
+.sixth-class {
+    grid-area: sixth;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #8f76bc;
+    padding: 20px;
+    flex-direction: column; 
+    text-align: center; 
+}
+
+.sixth-class img {
+    width: 150px; 
+    margin-bottom: 20px; 
+}
+
+.sixth-class h2 {
+    font-size: 24px;
+    color: #ffffff;
+    margin-bottom: 10px; 
+    font-family: Arvo, sans-serif;
+}
+
+.sixth-class p {
+    font-size: 14px;
+    color: #ffffff; 
+    margin: 0 auto;
+    max-width: 300px; 
+    font-family: 'Open Sans', sans-serif; 
+}
+
+.sixth-class button {
+    margin-top: 30px;
+    padding: 14px 28px;
+    border-radius: 50px;
+    background-color: #ffc80a;
+    color: #000;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    border: none;
+    cursor: pointer;
+}
+
+.seventh-class {
+    text-align: center;
+}
+
+.seventh-class img {
+    margin: 30px;
+    width:50%;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+.seventh-class h2 {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+    width: 54%;
+    text-align: center;
+    margin-left:70px;
+}
+
+.seventh-class a {
+    color: #27b9c2;
+    text-decoration: none;
+    font-family: arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px; 
+}
+    
+.eighth-class {
+    grid-area: eighth;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #27b9c2;
+}
+.eighth-class .minicaps
+{
+    position: absolute;
+    left: 30px;
+    top: 20px;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 5px;
+    font-size: 8px;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.eighth-class h3{
+    font-weight: bold;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    color: #fff;
+    text-align: center;
+}
+.eighth-class img{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.nineth-class {
+    grid-area: ninth;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    align-items: center;
+    text-align: center;
+    background-color: #38d5f4;
+    color: #fff;
+    flex-direction:column;
+    height: 240px;
+    padding-right: 34px;
+    padding-left: 34px;
+}
+.nineth-class img{
+    max-width: 100%;
+    vertical-align: middle;
+    display: flex;
+    flex-wrap: nowrap;
+
+}
+.nineth-class h3{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+
+.tenth-class {
+    grid-area: tenth;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.tenth-class button
+{
+    position: static;
+    background-color: #7bc424;
+    color: #fff;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 5px;
+    font-size: 8px;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-family: 'Open Sans', sans-serif;
+}
+.tenth-class h3{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+    width: 70%;
+    text-align: center;
+}
+
+.eleventh-class {
+    grid-area: eleventh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #2c2c2c;
+}
+.eleventh-class h3{
+    color: #fff;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+    width:34%;
+}
+.eleventh-class img{
+    position: relative;
+    left: -15%;
+    width:200px;
+    vertical-align: middle;
+    display: inline-block;
+    font-family: 'Open Sans', sans-serif;
+    line-height: 26px;
+}
+
+img {
+    width: 20%;
+}
